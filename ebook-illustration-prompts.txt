@@ -1,0 +1,78 @@
+=======================================================
+  40-এর পর যুদ্ধে নামো — AI Illustration Prompts (33)
+  Paste each into Bing Image Creator / Midjourney / etc.
+=======================================================
+
+1. [COVER / Ch.1.1] Ultra realistic editorial portrait, 42-year-old Bangladeshi man, slightly overweight with a soft belly, standing shirtless in front of a simple mirror, early morning soft sunlight through a window, neutral gray wall background, contemplative serious expression, dramatic side lighting, photorealistic, 4k.
+
+2. [Ch.1.2] Educational infographic, silhouette of a 45-year-old South Asian man's body with glowing markers — testosterone affects muscle, cortisol stores belly fat, insulin affects fat storage, clean flat vector style, green/orange accents, white background, 4k.
+
+3. [Ch.1.3] Medical comparison illustration, side-by-side cross-section of two male arms — fit 25-year-old (dense red muscle, thin fat) vs inactive 50-year-old (shrunken muscle, thick yellow fat), anatomical educational style, 4k.
+
+4. [Ch.1.4] Ultra realistic photo, 45-year-old Bangladeshi office worker slouched in a chair at desk, looking tired, soft belly over belt, hunched posture, computer screen glow, documentary style, 4k.
+
+5. [Ch.1.5] Infographic split-screen — left: peacefully sleeping man in dark tidy bedroom, slim silhouette; right: sleepless tired man staring at phone at 2 AM, with belly; green vs orange, flat vector, 4k.
+
+6. [Ch.2.1] Ultra realistic photo, 42-year-old Bangladeshi man sitting up on edge of bed at 5:30 AM, determined focused expression, soft blue pre-dawn light, simple tidy bedroom, cinematic, 4k.
+
+7. [Ch.2.2] Infographic, two paths — left "Motivation" flickering candle + idle man on couch; right "Discipline" solid green shield + man doing push-ups in rain, flat vector, 4k.
+
+8. [Ch.2.3] Ultra realistic photo, 45-year-old Bangladeshi man doing morning stretches on rooftop at dawn, golden sunrise, city skyline silhouette, fitness editorial, 4k.
+
+9. [Ch.2.4] Motivational infographic, a long path with weekly checkpoints, silhouette walking through changing weather, Day 1 -> Day 30 -> 1 Year, flat vector, 4k.
+
+10. [Ch.2.5] Minimalist motivational badge, green shield with five small icons, 45-year-old South Asian man's strong silhouette, flat design, green/orange accents, 4k.
+
+11. [Ch.3.1] Ultra realistic photo, 48-year-old Bangladeshi man having blood pressure checked by a doctor in a simple clinic, stethoscope, calm expression, editorial health photography, 4k.
+
+12. [Ch.3.2] BMI chart with color-coded South Asian male body silhouettes from underweight to obese, flat vector, green-yellow-orange-red gradient, 4k.
+
+13. [Ch.3.3] Ultra realistic photo, close-up of a man's midsection with a measuring tape around the waist at navel level, correct position demonstration, fitness instructional, 4k.
+
+14. [Ch.4.1] Ultra realistic photo, 45-year-old Bangladeshi man in a clean living room doing a bodyweight exercise on a mat, a chair nearby, morning light, home setup, 4k.
+
+15. [Ch.4.2] Ultra realistic photo, man doing arm circles and neck rolls warm-up on a mat, morning light, fitness instructional photography, 4k.
+
+16. [Ch.4.3] Ultra realistic photo, man performing a wall push-up with correct form, hands shoulder-width on a clean wall, body in straight line, side angle view, instructional, 4k.
+
+17. [Ch.4.4] Ultra realistic photo, man doing a chair squat, standing in front of a sturdy chair, lowering hips toward seat, chest up, back straight, side view, instructional, 4k.
+
+18. [Ch.4.5] Ultra realistic photo, man doing an incline push-up with hands on a sturdy chair, body straight, controlled descent, side angle, instructional, 4k.
+
+19. [Ch.4.6] Ultra realistic photo, man performing a static lunge with correct knee alignment, front knee over ankle, torso upright, side view demonstration, instructional, 4k.
+
+20. [Ch.4.7] Ultra realistic photo, man holding a full plank with perfect form, forearms on mat, body in straight line, core engaged, side view, instructional, 4k.
+
+21. [Ch.4.8] Ultra realistic photo, man doing slow mountain climbers in plank position, one knee drawn toward chest, controlled movement, side angle, instructional, 4k.
+
+22. [Ch.4.9] Ultra realistic photo, man performing the Superman back extension on a mat, face down, arms and legs lifted, neutral neck, side angle, instructional, 4k.
+
+23. [Ch.4.10] Ultra realistic photo, man doing a full push-up with correct form, hands shoulder-width, body straight line, controlled descent, side view, instructional, 4k.
+
+24. [Ch.5.1] Educational infographic, balance scale showing "calories in" (food) vs "calories out" (exercise), clean flat vector style, green/orange accents, 4k.
+
+25. [Ch.5.2] Educational infographic, three macros on a plate — protein (egg/chicken) green, carbs (rice/roti) orange, fats (oil/nuts) yellow, flat vector, 4k.
+
+26. [Ch.5.3] Educational infographic, 16:8 intermittent fasting clock — eating window orange, fasting window green, water glass icons during fast, flat vector, 4k.
+
+27. [Ch.6.1] Ultra realistic food photography, a clean healthy Bangladeshi meal plate — small portion of brown rice, grilled fish, dal, mixed vegetable, a boiled egg, top-down view, 4k.
+
+28. [Ch.6.2] Ultra realistic food photography, Bangladeshi breakfast — two boiled eggs, two whole wheat roti, a small cup of tea, on a wooden table, morning light, 4k.
+
+29. [Ch.6.3] Ultra realistic food photography, a neatly packed office lunch box with compartments — rice, dal, vegetable curry, a boiled egg, on a desk, 4k.
+
+30. [Ch.8.1] Ultra realistic photo, 45-year-old Bangladeshi man taking an evening walk in a park at golden hour, relaxed expression, casual activewear, lifestyle photography, 4k.
+
+31. [Ch.8.2] Educational infographic, sleep quality meter showing 7-8 hours as optimal in green, less than 6 in red, peaceful sleeping man silhouette, flat vector, 4k.
+
+32. [Ch.8.3] Educational infographic, step counter progress bar with daily milestones, silhouette of a man walking at different times of day, flat vector, 4k.
+
+33. [Ch.10.1] Minimalist motivational badge, a green shield with a star, "30 Days Complete" text space, 45-year-old South Asian man's proud silhouette, flat design, 4k.
+
+=======================================================
+NOTES:
+- Photo prompts: 1, 4, 6, 8, 11, 13, 14-23, 27-30
+- Infographic/vector prompts: 2, 3, 5, 7, 9, 10, 12, 24, 25, 26, 31, 32, 33
+- Book colors: green #3b4a2a, orange #e8722c
+- Best free tool: Bing Image Creator (bing.com/create)
+=======================================================
